@@ -1,0 +1,13 @@
+validator,model,total,matches,match_rate_percent
+cerberus,graph,600,600,100.0
+cerberus,tree,600,600,100.0
+cerberus,user,600,600,100.0
+jsonschema,graph,600,600,100.0
+jsonschema,tree,600,600,100.0
+jsonschema,user,600,600,100.0
+marshmallow,graph,600,600,100.0
+marshmallow,tree,600,600,100.0
+marshmallow,user,600,600,100.0
+pydantic,graph,600,600,100.0
+pydantic,tree,600,600,100.0
+pydantic,user,600,600,100.0

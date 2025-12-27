@@ -1,0 +1,49 @@
+{
+  "dataset_mode": "synthetic",
+  "cases": 1800,
+  "repeat": 1,
+  "runs": 3,
+  "depths": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "branching": 2,
+  "depth_repeat": 50,
+  "graph_sizes": [
+    10,
+    50,
+    100
+  ],
+  "graph_edge_factor": 2,
+  "graph_repeat": 50,
+  "synthetic": {
+    "seed": 42,
+    "valid_per_model": 300,
+    "invalid_per_model": 300,
+    "tree_depth": 5,
+    "tree_branching": 2,
+    "graph_nodes": 50,
+    "graph_edge_factor": 2
+  },
+  "validators": [
+    "jsonschema",
+    "pydantic",
+    "marshmallow",
+    "cerberus"
+  ],
+  "outputs": {
+    "correctness_csv": "results\\synth_final_with_parse\\correctness.csv",
+    "correctness_summary_csv": "results\\synth_final_with_parse\\correctness_summary.csv",
+    "correctness_mismatches_csv": "results\\synth_final_with_parse\\correctness_mismatches.csv",
+    "perf_agg_csv": "results\\synth_final_with_parse\\perf_agg.csv",
+    "perf_runs_csv": "results\\synth_final_with_parse\\perf_runs.csv",
+    "perf_by_model_agg_csv": "results\\synth_final_with_parse\\perf_by_model_agg.csv",
+    "perf_by_model_runs_csv": "results\\synth_final_with_parse\\perf_by_model_runs.csv",
+    "tree_depth_agg_csv": "results\\synth_final_with_parse\\tree_depth_agg.csv",
+    "tree_depth_runs_csv": "results\\synth_final_with_parse\\tree_depth_runs.csv",
+    "graph_size_agg_csv": "results\\synth_final_with_parse\\graph_size_agg.csv",
+    "graph_size_runs_csv": "results\\synth_final_with_parse\\graph_size_runs.csv"
+  }
+}

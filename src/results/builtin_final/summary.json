@@ -1,0 +1,42 @@
+{
+  "dataset_mode": "builtin",
+  "cases": 14,
+  "repeat": 500,
+  "runs": 5,
+  "depths": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "branching": 2,
+  "depth_repeat": 200,
+  "graph_sizes": [
+    10,
+    50,
+    100,
+    200
+  ],
+  "graph_edge_factor": 2,
+  "graph_repeat": 200,
+  "synthetic": null,
+  "validators": [
+    "jsonschema",
+    "pydantic",
+    "marshmallow",
+    "cerberus"
+  ],
+  "outputs": {
+    "correctness_csv": "results\\correctness.csv",
+    "correctness_summary_csv": "results\\correctness_summary.csv",
+    "correctness_mismatches_csv": "results\\correctness_mismatches.csv",
+    "perf_agg_csv": "results\\perf_agg.csv",
+    "perf_runs_csv": "results\\perf_runs.csv",
+    "perf_by_model_agg_csv": "results\\perf_by_model_agg.csv",
+    "perf_by_model_runs_csv": "results\\perf_by_model_runs.csv",
+    "tree_depth_agg_csv": "results\\tree_depth_agg.csv",
+    "tree_depth_runs_csv": "results\\tree_depth_runs.csv",
+    "graph_size_agg_csv": "results\\graph_size_agg.csv",
+    "graph_size_runs_csv": "results\\graph_size_runs.csv"
+  }
+}
