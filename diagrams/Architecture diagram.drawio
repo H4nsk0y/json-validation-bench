@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 YaBrowser/25.12.0.0 Safari/537.36" version="29.2.9">
+  <diagram name="Страница-1" id="6HAo9HaGUAh0cDB98YYL">
+    <mxGraphModel dx="1042" dy="568" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="25tDVW0P20PX8fYp7hhj-7" edge="1" parent="1" source="25tDVW0P20PX8fYp7hhj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25tDVW0P20PX8fYp7hhj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-9" edge="1" parent="1" source="25tDVW0P20PX8fYp7hhj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25tDVW0P20PX8fYp7hhj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-10" edge="1" parent="1" source="25tDVW0P20PX8fYp7hhj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25tDVW0P20PX8fYp7hhj-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" value="experiment.py" vertex="1">
+          <mxGeometry height="50" width="100" x="380" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="generators.py" vertex="1">
+          <mxGeometry height="50" width="100" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="models.py" vertex="1">
+          <mxGeometry height="50" width="100" x="314" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="metrics.py" vertex="1">
+          <mxGeometry height="50" width="100" x="450" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-11" edge="1" parent="1" source="25tDVW0P20PX8fYp7hhj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25tDVW0P20PX8fYp7hhj-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="results_io.py" vertex="1">
+          <mxGeometry height="50" width="100" x="580" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" value="results/" vertex="1">
+          <mxGeometry height="50" width="100" x="580" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="25tDVW0P20PX8fYp7hhj-8" edge="1" parent="1" source="25tDVW0P20PX8fYp7hhj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.432;entryY=-0.08;entryDx=0;entryDy=0;entryPerimeter=0;" target="25tDVW0P20PX8fYp7hhj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

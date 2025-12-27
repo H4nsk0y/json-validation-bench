@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+results/*/perf_runs.csv
+results/*/perf_by_model_runs.csv
+results/*/tree_depth_runs.csv
+results/*/graph_size_runs.csv
