@@ -1,0 +1,17 @@
+validator,structure,validations_per_s_median,has_path_pct,memory_dRSS_tracemalloc_mib
+jsonschema,user,2816,60,0.047 / 0.216
+jsonschema,tree,204,67,0.023 / 0.220
+jsonschema,graph,75,67,0.020 / 0.181
+jsonschema,sum,162,64,0.074 / 0.220
+pydantic,user,20762,100,0.012 / 0.003
+pydantic,tree,4870,100,0.020 / 0.066
+pydantic,graph,1089,100,0.020 / 0.084
+pydantic,sum,2521,100,0.027 / 0.088
+marshmallow,user,4080,100,0.020 / 0.126
+marshmallow,tree,365,100,0.020 / 0.122
+marshmallow,graph,128,100,0.020 / 0.175
+marshmallow,sum,268,100,0.043 / 0.179
+cerberus,user,295,100,0.035 / 0.168
+cerberus,tree,621,100,0.020 / 0.136
+cerberus,graph,26,100,0.227 / 0.524
+cerberus,sum,66,100,1.242 / 0.625
